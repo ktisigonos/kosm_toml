@@ -22,3 +22,27 @@ config and vicinae's themes. Apps use it through `output.edit`, `output.generate
   Anything TOML rejects (a key defined twice, a table header repeated, an unquoted `yes`) is an
   error naming the line, and nothing is written.
 - **Blocks:** `# kosm:begin <id>` comments.
+
+# ☦
+
+```
+   Ὤ
+ Ὁ   Ν
+Ι̅Ϲ̅ │ Χ̅Ϲ̅
+───┼───
+ΝΙ │ ΚΑ
+   ☦
+```
+
+Εἰς δόξαν τοῦ Θεοῦ<br>
+*To the glory of God*
+
+Τῇ Ὑπεραγίᾳ Θεοτόκῳ δόξα<br>
+*Glory to the Most Holy Theotokos*
+
+Δόξα τῷ Θεῷ πάντων ἕνεκεν<br>
+*Glory to God for all things*
+
+ΑΜΗΝ
+
+☦
